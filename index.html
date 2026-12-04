@@ -127,5 +127,45 @@
     <small>Demonstration website prototype.</small>
   </footer>
 
+<script>
+const enquiryForm = document.getElementById("bulkEnquiryForm");
+const submitButton = document.getElementById("submitEnquiry");
+
+submitButton.addEventListener("click", function () {
+
+  if (!enquiryForm.reportValidity()) {
+    return;
+  }
+
+  const formData = new FormData(enquiryForm);
+
+  const enquiry = {
+    name: formData.get("name"),
+    company: formData.get("company"),
+    city: formData.get("city"),
+    email: formData.get("email"),
+    phone: formData.get("phone"),
+    product: formData.get("product"),
+    quantity: formData.get("quantity"),
+    delivery: formData.get("delivery"),
+    requirements: formData.get("requirements")
+  };
+
+  const reference = "ABC-" + Date.now().toString().slice(-6);
+
+  const message = document.createElement("div");
+  message.className = "enquiry-success";
+  message.innerHTML =
+    "<h3>Enquiry received!</h3>" +
+    "<p>Your demo reference: <strong>" + reference + "</strong></p>" +
+    "<p>Thank you. Your requirement has been captured in this browser session.</p>";
+
+  enquiryForm.replaceWith(message);
+
+  console.log("Demo enquiry:", enquiry);
+
+});
+</script>
+
 </body>
 </html>
