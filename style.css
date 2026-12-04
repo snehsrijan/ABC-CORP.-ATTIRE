@@ -327,3 +327,12 @@ footer p:first-child {
     grid-template-columns: 1fr;
   }
 }
+/* PRODUCT IMAGES */
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 22px;
+  border-radius: 2px;
+}
