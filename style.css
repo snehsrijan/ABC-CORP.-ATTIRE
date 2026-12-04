@@ -274,3 +274,24 @@ footer p:first-child {
     width: 100%;
   }
 }
+/* ENQUIRY SUCCESS MESSAGE */
+.enquiry-success {
+  max-width: 650px;
+  margin-top: 30px;
+  padding: 28px;
+  background: #22292d;
+  border: 1px solid #c69a55;
+  border-left: 5px solid #c69a55;
+}
+
+.enquiry-success h3 {
+  color: #c69a55;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.enquiry-success p {
+  color: #f0f0eb;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
