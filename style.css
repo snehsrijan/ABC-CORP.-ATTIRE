@@ -217,3 +217,60 @@ footer p:first-child {
     padding: 23px;
   }
 }
+
+/* BULK ENQUIRY FORM */
+
+#bulkEnquiryForm {
+  display: grid;
+  gap: 12px;
+  max-width: 650px;
+  margin-top: 30px;
+}
+
+#bulkEnquiryForm label {
+  color: var(--light);
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#bulkEnquiryForm input,
+#bulkEnquiryForm select,
+#bulkEnquiryForm textarea {
+  width: 100%;
+  padding: 15px;
+  background: var(--dark);
+  color: var(--light);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+#bulkEnquiryForm input:focus,
+#bulkEnquiryForm select:focus,
+#bulkEnquiryForm textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+#bulkEnquiryForm textarea {
+  resize: vertical;
+}
+
+#bulkEnquiryForm button {
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+  width: fit-content;
+}
+
+#bulkEnquiryForm button:hover {
+  background: #d5ad70;
+}
+
+@media (max-width: 600px) {
+  #bulkEnquiryForm button {
+    width: 100%;
+  }
+}
