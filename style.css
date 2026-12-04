@@ -295,3 +295,35 @@ footer p:first-child {
   margin-bottom: 8px;
   font-size: 14px;
 }
+/* PRODUCT CATALOGUE LAYOUT */
+
+#products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+#products .eyebrow,
+#products h2 {
+  grid-column: 1 / -1;
+}
+
+#products .product {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;
+  margin-bottom: 0;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+#products .product:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+
+@media (max-width: 750px) {
+  #products {
+    grid-template-columns: 1fr;
+  }
+}
