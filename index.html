@@ -72,15 +72,53 @@
       </p>
     </section>
 
-    <section id="enquiry">
-      <p class="eyebrow">LET'S WORK TOGETHER</p>
-      <h2>Have a bulk requirement?</h2>
-      <p>Tell us what your organisation needs.</p>
-      <a href="mailto:hello@example.com" class="cta">
-        SEND AN ENQUIRY →
-      </a>
-    </section>
+<section id="enquiry">
+  <p class="eyebrow">LET'S WORK TOGETHER</p>
+  <h2>Request a Bulk Quote</h2>
+  <p>Tell us about your organisation's apparel requirements.</p>
 
+  <form id="bulkEnquiryForm">
+
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" placeholder="Full name" required>
+
+    <label for="company">Company / Organisation</label>
+    <input type="text" id="company" name="company" placeholder="Organisation name" required>
+
+    <label for="city">City</label>
+    <input type="text" id="city" name="city" placeholder="Your city" required>
+
+    <label for="email">Business Email</label>
+    <input type="email" id="email" name="email" placeholder="name@company.com" required>
+
+    <label for="phone">Phone / WhatsApp</label>
+    <input type="tel" id="phone" name="phone" placeholder="Contact number" required>
+
+    <label for="product">Select Product</label>
+    <select id="product" name="product" required>
+      <option value="">Choose a product</option>
+      <option value="T-shirts">T-shirts</option>
+      <option value="Sweatshirts">Sweatshirts</option>
+      <option value="Tracksuits">Tracksuits</option>
+    </select>
+
+    <label for="quantity">Estimated Quantity</label>
+    <input type="number" id="quantity" name="quantity" min="1" placeholder="e.g. 500" required>
+
+    <label for="delivery">Expected Delivery Date</label>
+    <input type="date" id="delivery" name="delivery">
+
+    <label for="requirements">Additional Requirements</label>
+    <textarea id="requirements" name="requirements" rows="5" placeholder="Fabric, colours, logo printing, sizes and other requirements"></textarea>
+
+    <button type="button" class="cta" id="submitEnquiry">
+      SUBMIT BULK ENQUIRY →
+    </button>
+
+  </form>
+</section>
+
+    
   </main>
 
   <footer>
